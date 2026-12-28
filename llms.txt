@@ -1,0 +1,24 @@
+# DIRCO Watch SA
+
+> A fact-first, zero-bias public record of South Africa's Department of International Relations and Cooperation (DIRCO) as an institution.
+
+Status: DRAFT (not indexed; robots.txt Disallow: /; noindex, nofollow)
+Software: AGPL-3.0. Data and text: CC BY-SA 4.0. Closed or proprietary use requires a written agreement (see COMMERCIAL.md). Official and third-party source material remains under its own terms.
+Static HTML with no JavaScript. Drafts are labelled.
+Contact: privacy@grokforum.site
+
+## Pages
+
+- [Home](https://dircowatch.grokforum.site/)
+- [Audits, budget and performance](https://dircowatch.grokforum.site/audits/)
+- [Oversight](https://dircowatch.grokforum.site/oversight/)
+- [Leadership](https://dircowatch.grokforum.site/leadership/)
+- [Missions abroad](https://dircowatch.grokforum.site/missions/)
+- [Sources](https://dircowatch.grokforum.site/sources/)
+- [Method](https://dircowatch.grokforum.site/method/)
+- [Privacy](https://dircowatch.grokforum.site/privacy/)
+
+## Machine-readable
+
+- [Sitemap](https://dircowatch.grokforum.site/sitemap.xml)
+- [Site manifest](https://dircowatch.grokforum.site/manifest.json)

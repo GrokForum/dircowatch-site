@@ -1,0 +1,62 @@
+{
+  "schema": "dircowatch.manifest/v1",
+  "site_id": "dircowatch-sa",
+  "name": "DIRCO Watch SA",
+  "status": "DRAFT",
+  "data_as_of": "2026-12-28",
+  "indexable": false,
+  "methodology_url": "https://dircowatch.grokforum.site/method/",
+  "privacy_url": "https://dircowatch.grokforum.site/privacy/",
+  "sitemap_url": "https://dircowatch.grokforum.site/sitemap.xml",
+  "llms_url": "https://dircowatch.grokforum.site/llms.txt",
+  "licence_code": "AGPL-3.0",
+  "licence_data": "CC BY-SA 4.0",
+  "contact": "privacy@grokforum.site",
+  "pages": [
+    "/",
+    "/audits/",
+    "/oversight/",
+    "/leadership/",
+    "/missions/",
+    "/sources/",
+    "/method/",
+    "/privacy/"
+  ],
+  "datasets": [
+    {
+      "id": "sources",
+      "title": "Source register",
+      "file": "data/sources.json",
+      "sha256": "147b392804ad707bba6d72c1ca565e7e6edb05cbe6cce86d415cada0d5744a85",
+      "published_in_site": false
+    },
+    {
+      "id": "audits_budget",
+      "title": "Audits, budget, property, vacancies and performance",
+      "file": "data/audits_budget.json",
+      "sha256": "0da53889e94de008d5143b54ec8df33cc074596a187f315de9b1617a64980e9b",
+      "published_in_site": false
+    },
+    {
+      "id": "oversight",
+      "title": "Parliamentary oversight",
+      "file": "data/oversight.json",
+      "sha256": "80467beb1a83747891bb9a2bb9f4f09235d21ec2a3f39985bfaf5b44c9633480",
+      "published_in_site": false
+    },
+    {
+      "id": "leadership",
+      "title": "Leadership",
+      "file": "data/leadership.json",
+      "sha256": "555efdd632a7b1c0ccd08986c6f5b2fdd18bee73201ddc9ba7890321990c6717",
+      "published_in_site": false
+    },
+    {
+      "id": "missions",
+      "title": "Missions abroad",
+      "file": "data/missions.json",
+      "sha256": "429ee3d082c349a070a344c91a3a9bc2479da928dfb19dc72d651012234628f7",
+      "published_in_site": false
+    }
+  ]
+}
