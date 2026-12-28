@@ -4,6 +4,7 @@
   "name": "DIRCO Watch SA",
   "status": "DRAFT",
   "data_as_of": "2026-12-28",
+  "cadence_days": null,
   "indexable": false,
   "methodology_url": "https://dircowatch.grokforum.site/method/",
   "privacy_url": "https://dircowatch.grokforum.site/privacy/",
