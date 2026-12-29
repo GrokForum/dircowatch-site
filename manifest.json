@@ -21,6 +21,7 @@
     "/missions/",
     "/statements/",
     "/votes/",
+    "/spending/",
     "/sources/",
     "/method/",
     "/privacy/"
@@ -30,7 +31,7 @@
       "id": "sources",
       "title": "Source register",
       "file": "data/sources.json",
-      "sha256": "65fde01647e050a2a337e31c521ecabe720dd840c665040a6d95023ca53650f4",
+      "sha256": "a1368017bfa395a908fc4f33e7b656de3f2fa4fddd81d5d11ab6abd064b00f83",
       "published_in_site": false
     },
     {
@@ -73,6 +74,13 @@
       "title": "UN General Assembly votes",
       "file": "data/unga_votes.json",
       "sha256": "fe39037cbcdf952ecdb99139d2a884f5ac756dfef363bdfca45017722c295604",
+      "published_in_site": false
+    },
+    {
+      "id": "spending",
+      "title": "Spending on travel, summits and other expenditure",
+      "file": "data/spending.json",
+      "sha256": "aadd4d4e2f8debe82033d243ec510f0b2af0d278f6122eb62fc72de0afb1ecc8",
       "published_in_site": false
     }
   ]
