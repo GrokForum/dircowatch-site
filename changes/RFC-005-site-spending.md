@@ -33,3 +33,10 @@ The site gate in `GrokForum/dircowatch-sa` passes on the build; every HTML page 
 ## Rollback
 
 Close the draft pull request, or revert the merge commit. Git history is the rollback. No `.bkp` files.
+
+## Addition: named G20 sponsors (29 Dec 2026)
+
+- **Pre-change commit:** `f1f97f6bdfde71c3d46f67a2a17378c347aa9b83` (previous head of `rfc/005-site-spending`).
+- `spending/index.html`: the G20 figures are followed by a table of 40 named G20 sponsorship entries for 2025/26 (cash and in-kind) and a comparison with the total reported in the reply to NW97. BRICS and SADC figures follow.
+- `method/index.html` and `manifest.json`: updated for the sponsor source and the changed dataset.
+- Rollback: revert the commit that adds this change. Everything listed under "What stays" above is unchanged.
