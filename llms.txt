@@ -16,6 +16,7 @@ Contact: privacy@grokforum.site
 - [Missions abroad](https://dircowatch.grokforum.site/missions/)
 - [Statements](https://dircowatch.grokforum.site/statements/)
 - [UN votes](https://dircowatch.grokforum.site/votes/)
+- [Spending](https://dircowatch.grokforum.site/spending/)
 - [Sources](https://dircowatch.grokforum.site/sources/)
 - [Method](https://dircowatch.grokforum.site/method/)
 - [Privacy](https://dircowatch.grokforum.site/privacy/)
