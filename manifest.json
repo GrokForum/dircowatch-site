@@ -3,7 +3,7 @@
   "site_id": "dircowatch-sa",
   "name": "DIRCO Watch SA",
   "status": "DRAFT",
-  "data_as_of": "2026-12-28",
+  "data_as_of": "2026-12-29",
   "cadence_days": null,
   "indexable": false,
   "methodology_url": "https://dircowatch.grokforum.site/method/",
@@ -19,6 +19,8 @@
     "/oversight/",
     "/leadership/",
     "/missions/",
+    "/statements/",
+    "/votes/",
     "/sources/",
     "/method/",
     "/privacy/"
@@ -28,7 +30,7 @@
       "id": "sources",
       "title": "Source register",
       "file": "data/sources.json",
-      "sha256": "147b392804ad707bba6d72c1ca565e7e6edb05cbe6cce86d415cada0d5744a85",
+      "sha256": "65fde01647e050a2a337e31c521ecabe720dd840c665040a6d95023ca53650f4",
       "published_in_site": false
     },
     {
@@ -57,6 +59,20 @@
       "title": "Missions abroad",
       "file": "data/missions.json",
       "sha256": "429ee3d082c349a070a344c91a3a9bc2479da928dfb19dc72d651012234628f7",
+      "published_in_site": false
+    },
+    {
+      "id": "statements",
+      "title": "Media statements timeline",
+      "file": "data/statements.json",
+      "sha256": "306ff25188243a3d2c1ceb257e36a0116f41e65624b4dcc5a8addda13351ceb6",
+      "published_in_site": false
+    },
+    {
+      "id": "unga_votes",
+      "title": "UN General Assembly votes",
+      "file": "data/unga_votes.json",
+      "sha256": "fe39037cbcdf952ecdb99139d2a884f5ac756dfef363bdfca45017722c295604",
       "published_in_site": false
     }
   ]
