@@ -40,3 +40,4 @@ Close the draft pull request, or revert the merge commit. Git history is the rol
 - `spending/index.html`: the G20 figures are followed by a table of 40 named G20 sponsorship entries for 2025/26 (cash and in-kind) and a comparison with the total reported in the reply to NW97. BRICS and SADC figures follow.
 - `method/index.html` and `manifest.json`: updated for the sponsor source and the changed dataset.
 - Rollback: revert the commit that adds this change. Everything listed under "What stays" above is unchanged.
+- **Correction (29 Dec 2026):** `spending/index.html` now attributes the excluded R60,000 "Various" in-kind entry to Cotonou instead of Conakry and states that the difference from the NW97 total includes the R1,968,000 in excluded entries; `manifest.json` has the updated data checksum.
